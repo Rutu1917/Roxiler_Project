@@ -1,0 +1,108 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Rutuja Musmade",
+      "email": "admin@example.com",
+      "password": "$2a$10$jUlHUGh3SFJkViv7gdjN7uYaxyPgkUjLOo4ORbeFIQO5fIXz1J5Sy",
+      "address": "System Admin Main Office, City Center, 100001",
+      "role": "Admin",
+      "created_at": "2026-06-04T18:10:14.184Z"
+    },
+    {
+      "id": 2,
+      "name": "Store Owner Alice Smith",
+      "email": "owner1@example.com",
+      "password": "$2a$10$Zt6gjrKJ7VTioEgRxY9wDe3ejMGTyYgiuK/hn6/.J7YNpX7cR7cVO",
+      "address": "Store 1 Address Road, Area 51",
+      "role": "StoreOwner",
+      "created_at": "2026-06-04T18:10:14.185Z"
+    },
+    {
+      "id": 3,
+      "name": "Store Owner Bob Johnson",
+      "email": "owner2@example.com",
+      "password": "$2a$10$Zt6gjrKJ7VTioEgRxY9wDe3ejMGTyYgiuK/hn6/.J7YNpX7cR7cVO",
+      "address": "Store 2 Address Road, Area 52",
+      "role": "StoreOwner",
+      "created_at": "2026-06-04T18:10:14.185Z"
+    },
+    {
+      "id": 4,
+      "name": "Normal User Charlie Brown",
+      "email": "user@example.com",
+      "password": "$2a$10$idVbL6AG38rXgkUuIypyhOx7cjqsREys7JS5DlVte1I9F0gjHMMQK",
+      "address": "789 Residential Way, Greenfield",
+      "role": "User",
+      "created_at": "2026-06-04T18:10:14.185Z"
+    },
+    {
+      "id": 5,
+      "name": "Normal User David Miller",
+      "email": "david@example.com",
+      "password": "$2a$10$idVbL6AG38rXgkUuIypyhOx7cjqsREys7JS5DlVte1I9F0gjHMMQK",
+      "address": "321 Suburban Crescent, Riverdale",
+      "role": "User",
+      "created_at": "2026-06-04T18:10:14.185Z"
+    },
+    {
+      "id": 6,
+      "name": "Normal User Elizabeth Bennet",
+      "email": "elizabeth@example.com",
+      "password": "$2a$10$SAmkrLBgQuUBpMVDVJyCU.yS5lLvLpdGu8htGvwt.FlonsTHf4h1e",
+      "address": "Longbourn House, Hertfordshire, UK",
+      "role": "User",
+      "created_at": "2026-06-04T18:25:31.984Z"
+    }
+  ],
+  "stores": [
+    {
+      "id": 1,
+      "name": "Premium Grocery Superstore",
+      "email": "grocery@example.com",
+      "address": "123 Grocery Lane, Shopping District",
+      "owner_id": 2,
+      "created_at": "2026-06-04T18:10:14.185Z"
+    },
+    {
+      "id": 2,
+      "name": "Modern Electronics Outlet",
+      "email": "electronics@example.com",
+      "address": "456 Tech Boulevard, Silicon Valley",
+      "owner_id": 3,
+      "created_at": "2026-06-04T18:10:14.185Z"
+    }
+  ],
+  "ratings": [
+    {
+      "id": 1,
+      "user_id": 4,
+      "store_id": 1,
+      "rating": 3,
+      "created_at": "2026-06-04T18:10:14.185Z",
+      "updated_at": "2026-06-05T16:28:45.704Z"
+    },
+    {
+      "id": 2,
+      "user_id": 4,
+      "store_id": 2,
+      "rating": 2,
+      "created_at": "2026-06-04T18:10:14.185Z",
+      "updated_at": "2026-06-05T16:28:48.510Z"
+    },
+    {
+      "id": 3,
+      "user_id": 5,
+      "store_id": 1,
+      "rating": 5,
+      "created_at": "2026-06-04T18:10:14.185Z"
+    },
+    {
+      "id": 4,
+      "user_id": 5,
+      "store_id": 2,
+      "rating": 3,
+      "created_at": "2026-06-04T18:10:14.185Z"
+    }
+  ]
+}
